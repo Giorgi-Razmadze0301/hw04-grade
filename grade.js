@@ -21,13 +21,13 @@ const status = score >= 51 ? "passed" : "not passed";
 
 switch (grade) {
   case "A":
-        console.log("Excellent!");
+        console.log("Perfect!");
     break;
     case "B":
-        console.log("Very Good!");
+        console.log("Great job!");
     break;
     case "C":
-        console.log("Good job!");
+        console.log("Good score!");
     break;
     case "D":
         console.log("Not Bad!");
